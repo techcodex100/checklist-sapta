@@ -1,0 +1,7 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+pdfplumber==0.10.3
+reportlab==3.6.13
+python-multipart==0.0.9
+pydantic==2.6.4
+typing_extensions==4.10.0
